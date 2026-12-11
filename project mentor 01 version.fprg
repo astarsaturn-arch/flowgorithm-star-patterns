@@ -4,9 +4,10 @@
         <attribute name="name" value="project mentor 01 version"/>
         <attribute name="authors" value="Timurkhon"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-10 07:19:01 "/>
+        <attribute name="saved" value="2026-12-11 05:52:19 "/>
         <attribute name="created" value="VGltdXJraG9uO1VTRVItUEM7MjAyNi0xMi0xMDsiMDY6MzI6NDAgIjsyNjU2"/>
         <attribute name="edited" value="VGltdXJraG9uO1VTRVItUEM7MjAyNi0xMi0xMDsiMDc6MTk6MDEgIjs0OzI3NzA="/>
+        <attribute name="edited" value="TWF4bWFkYW1pbm92LVRpbXVyeG87UEMtMDc7MjAyNi0xMi0xMTsiMDU6NTI6MTkgIjsxOzM2NTA="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -21,10 +22,10 @@
                     <output expression="&quot;&#1053;&#1077;&#1090; &#1090;&#1072;&#1082;&#1086;&#1075;&#1086; &#1091;&#1079;&#1086;&#1088;&#1072;!&quot;" newline="True"/>
                     <input variable="pattern"/>
                 </while>
-                <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1088;&#1072;&#1079;&#1084;&#1077;&#1088; (1-20)&quot;" newline="True"/>
+                <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1088;&#1072;&#1079;&#1084;&#1077;&#1088; (1-36)&quot;" newline="True"/>
                 <input variable="N"/>
-                <while expression="N &lt; 1 or N &gt; 20">
-                    <output expression="&quot;&#1056;&#1072;&#1079;&#1084;&#1077;&#1088; &#1086;&#1090; 1 &#1076;&#1086; 20!&quot;" newline="True"/>
+                <while expression="N &lt; 1 or N &gt; 36">
+                    <output expression="&quot;&#1056;&#1072;&#1079;&#1084;&#1077;&#1088; &#1086;&#1090; 1 &#1076;&#1086; 36!&quot;" newline="True"/>
                     <input variable="N"/>
                 </while>
                 <if expression="pattern == 1">
@@ -46,9 +47,14 @@
                             <then>
                                 <assign variable="i" expression="1"/>
                                 <while expression="i &lt;= N">
-                                    <assign variable="row" expression="&quot;&quot;"/>
+                                    <assign variable="row" expression="&quot; &quot;"/>
                                     <assign variable="j" expression="1"/>
                                     <while expression="j &lt;= 1">
+                                        <assign variable="row" expression="row &amp; &quot;*&quot;"/>
+                                        <assign variable="j" expression="j + 1"/>
+                                    </while>
+                                    <assign variable="j" expression="1"/>
+                                    <while expression="j &lt;= 1 * i - 1">
                                         <assign variable="row" expression="row &amp; &quot;*&quot;"/>
                                         <assign variable="j" expression="j + 1"/>
                                     </while>
